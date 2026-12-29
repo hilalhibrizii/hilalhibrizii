@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 0 1200 206" role="img" aria-label="Hilal Hibrizi Roles, Focus, and Ecosystem">
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="383" height="205" rx="14" fill="#201d19" stroke="#e8f7ee" stroke-opacity="0.12" />
+    <text x="24" y="30" fill="#c28a94" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4">01 / LEADERSHIP &amp; ROLES</text>
+    <line x1="24" y1="48" x2="360" y2="48" stroke="#e8f7ee" stroke-opacity="0.09" />
+
+    <text x="24" y="76" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Chief Technology Officer</text>
+    <text x="360" y="76" text-anchor="end" fill="#c28a94" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">PT. Ayalna Inovasi Group</text>
+
+    <line x1="24" y1="96" x2="360" y2="96" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="124" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Founder</text>
+    <text x="360" y="124" text-anchor="end" fill="#c9d6ea" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">DigitraDev Studio</text>
+
+    <line x1="24" y1="144" x2="360" y2="144" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="172" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Machine Learning Alumnus</text>
+    <text x="360" y="172" text-anchor="end" fill="#7fc9a0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">Bangkit Academy</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(404, 0)">
+    <rect x="0.5" y="0.5" width="391" height="205" rx="14" fill="#201d19" stroke="#e8f7ee" stroke-opacity="0.12" />
+    <text x="24" y="30" fill="#c9d6ea" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4">02 / ENGINEERING SPECIALTY</text>
+    <line x1="24" y1="48" x2="368" y2="48" stroke="#e8f7ee" stroke-opacity="0.09" />
+
+    <text x="24" y="76" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Scalable Backend Systems</text>
+    <text x="368" y="76" text-anchor="end" fill="#8f978f" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Rust · Python · NestJS</text>
+
+    <line x1="24" y1="96" x2="368" y2="96" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="124" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">AI &amp; Computer Vision</text>
+    <text x="368" y="124" text-anchor="end" fill="#8f978f" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">LLM Agents · Vision</text>
+
+    <line x1="24" y1="144" x2="368" y2="144" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="172" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Native &amp; Local-First Apps</text>
+    <text x="368" y="172" text-anchor="end" fill="#8f978f" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Tauri 2 · SQLite · E2EE</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(816, 0)">
+    <rect x="0.5" y="0.5" width="383" height="205" rx="14" fill="#201d19" stroke="#e8f7ee" stroke-opacity="0.12" />
+    <text x="24" y="30" fill="#7fc9a0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4">03 / ECOSYSTEM &amp; BASE</text>
+    <line x1="24" y1="48" x2="360" y2="48" stroke="#e8f7ee" stroke-opacity="0.09" />
+
+    <circle cx="30" cy="71" r="3.5" fill="#7fc9a0">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="44" y="76" fill="#f2faf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Building @Ayalna-Inovasi-Group</text>
+
+    <line x1="24" y1="96" x2="360" y2="96" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="124" fill="#8f978f" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">LOCATION</text>
+    <text x="360" y="124" text-anchor="end" fill="#f2faf5" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">Kendari, Indonesia</text>
+
+    <line x1="24" y1="144" x2="360" y2="144" stroke="#e8f7ee" stroke-opacity="0.09" />
+    <text x="24" y="172" fill="#8f978f" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">ECOSYSTEM HUB</text>
+    <text x="360" y="172" text-anchor="end" fill="#c9d6ea" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">https://ayalna.id</text>
+  </g>
+</svg>

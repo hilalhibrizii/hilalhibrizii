@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="242" viewBox="0 0 1200 242" role="img" aria-label="Hilal Hibrizi Core Engineering Capabilities">
+  
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="589" height="113" rx="14" fill="#fbfdfb" stroke="#3c362a" stroke-opacity="0.15" />
+    <text x="22" y="26" fill="#4f6480" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.3">01 · BACKEND &amp; DISTRIBUTED SYSTEMS</text>
+    <text x="22" y="49" fill="#2c271f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">High-Throughput APIs &amp; Architecture</text>
+    <text x="22" y="70" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Designing resilient microservices, role-based access control, real-time sockets,</text>
+    <text x="22" y="86" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">and clean database schemas built for reliability under production load.</text>
+    <text x="22" y="103" fill="#6f695c" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Rust  ·  Python  ·  NestJS  ·  Fastify  ·  Node.js  ·  MySQL  ·  PostgreSQL</text>
+  </g>
+  <g transform="translate(610, 0)">
+    <rect x="0.5" y="0.5" width="589" height="113" rx="14" fill="#fbfdfb" stroke="#3c362a" stroke-opacity="0.15" />
+    <text x="22" y="26" fill="#8a5a1f" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.3">02 · AI ENGINEERING &amp; COMPUTER VISION</text>
+    <text x="22" y="49" fill="#2c271f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Measured AI Agents &amp; Vision Models</text>
+    <text x="22" y="70" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Integrating structured LLM workflows, deterministic document agents,</text>
+    <text x="22" y="86" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">and fine-tuned computer vision models into real-world applications.</text>
+    <text x="22" y="103" fill="#6f695c" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">LLM Pipelines  ·  Computer Vision  ·  TensorFlow  ·  TFLite  ·  Python</text>
+  </g>
+  <g transform="translate(0, 128)">
+    <rect x="0.5" y="0.5" width="589" height="113" rx="14" fill="#fbfdfb" stroke="#3c362a" stroke-opacity="0.15" />
+    <text x="22" y="26" fill="#663f46" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.3">03 · FULLSTACK &amp; DESIGN ENGINEERING</text>
+    <text x="22" y="49" fill="#2c271f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Editorial Web Interfaces &amp; Platforms</text>
+    <text x="22" y="70" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Crafting crisp, accessible, high-performance web applications and</text>
+    <text x="22" y="86" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">internal operational dashboards with modern TypeScript &amp; React.</text>
+    <text x="22" y="103" fill="#6f695c" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">React 19  ·  TypeScript  ·  Vite  ·  Tailwind CSS  ·  REST &amp; WebSockets</text>
+  </g>
+  <g transform="translate(610, 128)">
+    <rect x="0.5" y="0.5" width="589" height="113" rx="14" fill="#fbfdfb" stroke="#3c362a" stroke-opacity="0.15" />
+    <text x="22" y="26" fill="#2f6b4f" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="1.3">04 · NATIVE, MOBILE &amp; LOCAL-FIRST</text>
+    <text x="22" y="49" fill="#2c271f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Offline-First Desktop &amp; Android Apps</text>
+    <text x="22" y="70" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Building fast native shells with embedded SQLite, end-to-end encryption,</text>
+    <text x="22" y="86" fill="#5e594d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">and seamless cross-device cloud synchronization.</text>
+    <text x="22" y="103" fill="#6f695c" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Tauri 2  ·  Electron  ·  Kotlin  ·  SQLite  ·  Supabase RLS  ·  Docker</text>
+  </g>
+</svg>
